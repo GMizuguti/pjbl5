@@ -5,7 +5,7 @@ Projeto simples para cadastro, listagem, edicao, exclusao e visualizacao de jogo
 ## Estrutura
 
 ```text
-meudeus/
+raiz/
   backend/
   frontend/
   db/
